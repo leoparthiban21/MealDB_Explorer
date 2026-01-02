@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Meal Explorer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<header>
+    <h1 class="fancy-title">
+        🍽️ Meal Explorer
+        <span>Find Meals with Least Ingredients ⭐</span>
+    </h1>
+    <button class="mode-btn" onclick="toggleMode()">🌙</button>
+</header>
+
+
+<div class="search-container">
+    <input id="searchInput" placeholder="🔍 Search dish or ingredient">
+    <button onclick="searchMeal()">Search</button>
+</div>
+
+
+<h2 class="section-title">🍱 Food Categories</h2>
+<div id="categories" class="cards"></div>
+
+
+<div id="listPopup" class="popup">
+    <div class="popup-content wide">
+        <span class="close" onclick="closeListPopup()">✖</span>
+        <h2 id="popupTitle"></h2>
+        <div id="popupMeals" class="cards"></div>
+    </div>
+</div>
+
+
+<div id="detailPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closeDetail()">✖</span>
+        <div id="detailBody"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

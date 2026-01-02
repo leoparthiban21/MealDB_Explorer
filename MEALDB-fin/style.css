@@ -1,0 +1,176 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    transition: 0.3s;
+}
+
+body.light {
+    background: #f5f5dc;
+    color: #000;
+}
+
+body.dark {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.fancy-title {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.fancy-title span {
+    display: block;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.mode-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    border-radius: 50%;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-container input {
+    padding: 10px;
+    width: 260px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.search-container button {
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: none;
+    background: #ff9800;
+    color: white;
+}
+
+.section-title {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.2s;
+}
+
+body.dark .card {
+    background: #2a2a2a;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.highlight {
+    border: 3px solid gold;
+    box-shadow: 0 0 12px gold;
+}
+
+
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    overflow-y: auto; 
+    padding: 20px;
+}
+
+.popup-content {
+    background: white;
+    margin: 40px auto;
+    padding: 16px;
+    max-width: 600px;
+    width: 90%;
+    border-radius: 12px;
+    max-height: 90vh;      
+    overflow-y: auto;      
+}
+
+body.dark .popup-content {
+    background: #2a2a2a;
+}
+
+
+.popup-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.popup-content::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+
+body.dark .popup-content::-webkit-scrollbar-track {
+    background: #2a2a2a; 
+}
+
+.popup-content::-webkit-scrollbar-thumb {
+    background: #888; 
+    border-radius: 4px;
+}
+
+body.dark .popup-content::-webkit-scrollbar-thumb {
+    background: #555; 
+}
+
+
+.popup-content::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+body.dark .popup-content::-webkit-scrollbar-thumb:hover {
+    background: #777;
+}
+
+
+.close {
+    float: right;
+    cursor: pointer;
+}
+
+.detail-img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.ingredients {
+    columns: 2;
+    font-size: 13px;
+}
